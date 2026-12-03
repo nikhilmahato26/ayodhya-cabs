@@ -23,8 +23,10 @@ export interface TaxiEnquiryPayload {
   pickupLocation: string
   dropLocation: string
   journeyDate: string
+  pickupTime?: string
   vehiclePreference: string
   tripType: string
+  serviceMode?: string
   passengers: string
   requirements?: string
 }
@@ -36,13 +38,27 @@ export function formatTaxiEnquiryMessage(data: TaxiEnquiryPayload): string {
     '',
     `Name: ${data.fullName}`,
     `Phone: ${data.phone}`,
+  ]
+
+  if (data.serviceMode) {
+    lines.push(`Enquiry Category: ${data.serviceMode}`)
+  }
+
+  lines.push(
     `Pickup Location: ${data.pickupLocation}`,
     `Drop Location: ${data.dropLocation}`,
     `Journey Date: ${data.journeyDate}`,
+  )
+
+  if (data.pickupTime?.trim()) {
+    lines.push(`Pickup Time: ${data.pickupTime.trim()}`)
+  }
+
+  lines.push(
     `Vehicle Preference: ${data.vehiclePreference}`,
     `Trip Type: ${data.tripType}`,
     `Number of Passengers: ${data.passengers}`,
-  ]
+  )
 
   if (data.requirements?.trim()) {
     lines.push(`Additional Requirements: ${data.requirements.trim()}`)

@@ -54,14 +54,14 @@ export function BrandMark({ variant = 'dark', className = '' }: BrandMarkProps) 
 
       <span className="flex min-w-0 flex-col leading-none">
         <span
-          className={`font-heading text-[15px] font-extrabold tracking-[0.05em] uppercase sm:text-lg sm:tracking-[0.06em] ${
+          className={`font-heading text-sm font-extrabold tracking-[0.04em] uppercase sm:text-lg sm:tracking-[0.06em] ${
             isLight ? 'text-white' : 'text-navy'
           }`}
         >
           Ayodhya Cabs
         </span>
         <span
-          className={`mt-1 truncate text-[9px] font-semibold tracking-[0.13em] uppercase sm:text-[11px] sm:tracking-[0.2em] ${
+          className={`mt-1 truncate text-[8.5px] font-semibold tracking-[0.07em] uppercase sm:text-[11px] sm:tracking-[0.2em] ${
             isLight ? 'text-gold-light' : 'text-saffron'
           }`}
         >

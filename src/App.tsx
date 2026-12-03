@@ -132,7 +132,11 @@ function LandingPage() {
       />
 
       <main id="main-content">
-        <HeroSection onNavigateSection={handleNavigateSection} />
+        <HeroSection
+          onNavigateSection={handleNavigateSection}
+          selectedVehicle={selectedVehicle}
+          selectedTripType={selectedTripType}
+        />
         <AboutSection onNavigateSection={handleNavigateSection} />
         <ServicesSection onNavigateSection={handleNavigateSection} />
         <FleetSection onSelectVehicleForBooking={handleSelectVehicle} />

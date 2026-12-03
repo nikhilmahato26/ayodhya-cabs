@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-heading: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FAF7F2;
+  --color-sand: #F3ECE1;
+  --color-stone: #E7DFD3;
+  --color-charcoal: #111827;
+  --color-navy: #0F172A;
+  --color-slate-ink: #2D333B;
+  --color-muted-ink: #525B66;
+  --color-saffron: #C2410C;
+  --color-saffron-hover: #9A3412;
+  --color-saffron-soft: #FFF3EB;
+  --color-gold: #B48A3E;
+  --color-gold-light: #D4AE6A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-slate-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--color-navy);
+    letter-spacing: -0.02em;
+  }
+
+  /* Offset smooth scroll targets for sticky navbar height */
+  section[id],
+  footer[id] {
+    scroll-margin-top: 84px;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C2410C;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

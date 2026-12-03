@@ -1,3 +1,4 @@
+import brandLogo from '../assets/images/brand-logo.png'
 import heroAyodhya from '../assets/images/hero-ayodhya.jpg'
 import beyondAyodhya from '../assets/images/beyond-ayodhya.jpg'
 import destRamMandir from '../assets/images/dest-ram-mandir.jpg'
@@ -16,6 +17,10 @@ import tourSpiritual from '../assets/images/tour-spiritual.jpg'
 import tourFamily from '../assets/images/tour-family.jpg'
 import tourOutstation from '../assets/images/tour-outstation.jpg'
 import tourCustom from '../assets/images/tour-custom.jpg'
+
+export const BRAND_MEDIA = {
+  logo: brandLogo,
+} as const
 
 export const HERO_MEDIA = {
   main: heroAyodhya,
